@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/NutriCitas/static/css/main.e0dd79c1.css",
+    "main.js": "/NutriCitas/static/js/main.f67c3896.js",
+    "index.html": "/NutriCitas/index.html",
+    "main.e0dd79c1.css.map": "/NutriCitas/static/css/main.e0dd79c1.css.map",
+    "main.f67c3896.js.map": "/NutriCitas/static/js/main.f67c3896.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e0dd79c1.css",
+    "static/js/main.f67c3896.js"
+  ]
+}
