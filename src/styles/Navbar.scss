@@ -1,0 +1,57 @@
+@import 'variables';
+
+.navbar {
+  background-color: $white;
+  padding: 16px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-shadow: $shadow;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+
+  &__brand {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  &__logo { font-size: 28px; }
+
+  &__title {
+    font-size: 22px;
+    font-weight: 700;
+    color: $primary-dark;
+  }
+
+  &__links {
+    list-style: none;
+    display: flex;
+    gap: 24px;
+
+    a {
+      text-decoration: none;
+      color: $text-light;
+      font-weight: 500;
+      padding: 8px 16px;
+      border-radius: $border-radius-sm;
+      transition: all 0.2s;
+
+      &:hover, &.active {
+        background-color: $primary-light;
+        color: $primary-dark;
+      }
+    }
+  }
+
+  @media (max-width: 600px) {
+    flex-direction: column;
+    gap: 12px;
+
+    &__links {
+      gap: 8px;
+      a { padding: 6px 10px; font-size: 14px; }
+    }
+  }
+}

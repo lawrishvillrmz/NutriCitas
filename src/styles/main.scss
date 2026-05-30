@@ -1,0 +1,61 @@
+@import 'variables';
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: $gray-light;
+  color: $text;
+}
+
+.btn-primary {
+  background-color: $primary;
+  color: $white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: $border-radius-sm;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background 0.2s;
+  &:hover { background-color: $primary-dark; }
+}
+
+.btn-secondary {
+  background-color: $gray;
+  color: $text;
+  border: none;
+  padding: 10px 20px;
+  border-radius: $border-radius-sm;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background 0.2s;
+  &:hover { background-color: $gray-dark; color: $white; }
+}
+
+.btn-success {
+  background-color: $success;
+  color: $white;
+  border: none;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 16px;
+  &:hover { opacity: 0.85; }
+}
+
+.btn-danger {
+  background-color: $danger;
+  color: $white;
+  border: none;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 16px;
+  &:hover { opacity: 0.85; }
+}

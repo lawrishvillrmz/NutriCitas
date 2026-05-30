@@ -1,0 +1,37 @@
+@import 'variables';
+
+.appointment-card {
+  background: $white;
+  border-radius: $border-radius;
+  padding: 20px;
+  box-shadow: $shadow;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: box-shadow 0.2s;
+
+  &:hover { box-shadow: $shadow-hover; }
+
+  &__info {
+    h3 { font-size: 18px; margin-bottom: 6px; }
+    p { color: $text-light; font-size: 14px; margin-bottom: 4px; }
+  }
+
+  &__actions {
+    display: flex;
+    gap: 8px;
+  }
+}
+
+.status {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+  margin-top: 8px;
+
+  &--pending { background: #FFF9C4; color: #F57F17; }
+  &--done { background: #E8F5E9; color: $primary-dark; }
+  &--cancelled { background: #FFEBEE; color: $danger; }
+}
